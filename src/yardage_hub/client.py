@@ -10,7 +10,7 @@ import urllib.request
 from . import __version__
 
 BASE_URL = "https://yardage-hub.lukhed.workers.dev/v1"
-DOCS_URL = "https://lukeheide.com/sports/yardage-hub/docs"
+DOCS_URL = "https://loopdiaries.com/developers/docs"
 
 
 class YardageHubError(Exception):
@@ -30,8 +30,8 @@ class YardageHubError(Exception):
 class YardageHub:
     """Calls the yardage-hub API with your key.
 
-    `key` defaults to the YARDAGE_HUB_KEY environment variable. Get a key from your profile page at
-    lukeheide.com.
+    `key` defaults to the YARDAGE_HUB_KEY environment variable. Get a key at
+    https://loopdiaries.com/developers.
     """
 
     def __init__(self, key=None, base_url=BASE_URL, timeout=30):

@@ -16,8 +16,8 @@ setup(
     author_email="lukhed.mail@gmail.com",
     url="https://github.com/lukhed/yardage-hub-python",
     project_urls={
-        "Homepage": "https://lukeheide.com/sports/yardage-hub",
-        "Documentation": "https://lukeheide.com/sports/yardage-hub/docs",
+        "Homepage": "https://loopdiaries.com/developers",
+        "Documentation": "https://loopdiaries.com/developers/docs",
     },
     package_dir={"": "src"},
     packages=find_packages(where="src"),
