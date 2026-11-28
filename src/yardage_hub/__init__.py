@@ -1,6 +1,6 @@
 """Python client for the yardage-hub golf course API."""
 
-__version__ = "1.1.0"
+__version__ = "1.1.1"
 
 from .client import BASE_URL, DOCS_URL, YardageHub, YardageHubError
 
