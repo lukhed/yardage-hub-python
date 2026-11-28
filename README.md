@@ -1,12 +1,12 @@
 # yardage-hub-python
 
-A Python client for [yardage-hub](https://lukeheide.com/sports/yardage-hub), an open,
+A Python client for [yardage-hub](https://loopdiaries.com/developers), an open,
 crowdsourced database of golf courses: where they are, and their scorecards (holes, par,
 handicaps, tees, ratings, slopes, yardages). It starts from OpenStreetMap, and golfers fill in
 the rest.
 
 This README is a quick start. The full API documentation is at
-**[lukeheide.com/sports/yardage-hub/docs](https://lukeheide.com/sports/yardage-hub/docs)**.
+**[loopdiaries.com/developers/docs](https://loopdiaries.com/developers/docs)**.
 
 ## Install
 
@@ -18,8 +18,8 @@ Python 3.9+, no dependencies.
 
 ## Get a key
 
-Every call needs a key. Sign in at [lukeheide.com](https://lukeheide.com), open your profile
-page, and generate one. It's shown once, so copy it somewhere safe; if you lose it, regenerate it.
+Every call needs a key. Sign in at [loopdiaries.com/developers](https://loopdiaries.com/developers),
+verify your email, and generate one. It's shown once, so copy it somewhere safe; if you lose it, regenerate it.
 Free keys allow 1,000 calls a day and 30 a minute.
 
 ```python
@@ -120,7 +120,7 @@ from a mistake of ours: each has `kind` (`total`, `yardage`, `par`, `handicap`, 
 | `submit_scorecard_photos(course_id, photos, note, contributor_ref, contributor_name)` | Send 1–4 photos of a course's scorecard; once approved they become its `scorecard_url` |
 
 Each method returns the API's JSON as Python dicts and lists. The fields are described in the
-[docs](https://lukeheide.com/sports/yardage-hub/docs).
+[docs](https://loopdiaries.com/developers/docs).
 
 ## Writing: apply for write access
 
@@ -129,8 +129,9 @@ every edit, so they need a key with **write access**. New keys don't have it; a 
 gets a 403.
 
 1. **Contribute on the site first.** Suggest edits on course pages at
-   [lukeheide.com/sports/yardage-hub](https://lukeheide.com/sports/yardage-hub).
-2. **Once 5 of your edits are approved**, apply on your profile page. Say what you'll write, e.g.
+   [loopdiaries.com](https://loopdiaries.com).
+2. **Once 5 of your edits are approved**, apply on the
+   [developer page](https://loopdiaries.com/developers). Say what you'll write, e.g.
    "building an app that lets people suggest edits".
 3. **The maintainer reviews the application.** Once it's granted, your key can call the write
    methods.
