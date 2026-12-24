@@ -1,9 +1,9 @@
 # yardage-hub-python
 
-A Python client for [yardage-hub](https://loopdiaries.com/developers), an open,
-crowdsourced database of golf courses: where they are, and their scorecards (holes, par,
-handicaps, tees, ratings, slopes, yardages). It starts from OpenStreetMap, and golfers fill in
-the rest.
+A Python client for [yardage-hub](https://loopdiaries.com/developers), a **free golf course
+API**: 16,000+ US golf courses, where they are, and their scorecards (holes, par, handicaps,
+tees, ratings, slopes, yardages). A free key gives 1,000 calls a day, no card needed. The data
+is open (ODbL): it starts from OpenStreetMap, and golfers fill in the rest.
 
 This README is a quick start. The full API documentation is at
 **[loopdiaries.com/developers/docs](https://loopdiaries.com/developers/docs)**.
